@@ -1,6 +1,6 @@
 import telebot
 import math
-TOKEN = '8528411175:AAE80deCqhYAIL725IdTrsoPRiv7ghxs_rs'
+TOKEN = 'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX'
 
 bot = telebot.TeleBot(TOKEN)
 
